@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+  }
+  
+  header {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+  }
+  
+  nav ul li {
+    margin: 0 1rem;
+  }
+  
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  section {
+    padding: 2rem;
+    max-width: 800px;
+    margin: auto;
+  }
+  
+  h2 {
+    border-bottom: 2px solid #333;
+    padding-bottom: 0.5rem;
+  }
+  
+  .message{
+    position: relative; 
+      display: inline-block;
+    font-size: 20px;	
+  }
+  
+  .message-cache{
+    visibility: hidden; /* Message invisible par défaut */
+      background-color: #333; /* Fond du message */
+      color: #fff; /* Couleur du texte */
+      text-align: center;
+      padding: 10px;
+      border-radius: 5px;
+      position: absolute;
+      top: 120%; /* Positionné sous l'élément principal */
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1; /* Assure que le message est au-dessus */
+      white-space: nowrap; /* Évite les retours à la ligne */
+      opacity: 0; /* Initialement transparent */
+      transition: opacity 0.3s ease;
+  }
+  
+  .message:hover{
+    color: #0066FF;
+  }	
+  
+  .message:hover .message-cache{
+    visibility: visible; /* Rendre visible */
+      opacity: 1;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  form input,
+  form textarea {
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  form button {
+    padding: 0.7rem;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  form button:hover {
+    background-color: #555;
+  }
+  
+  .infos-contact p, .infos-contact a {
+    margin: 0.2rem 0;
+  }
+  
+  footer {
+    background-color: #eee;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+  }
+  

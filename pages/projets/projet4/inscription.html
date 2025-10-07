@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - Stackfinder</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Inscription</h1>
+        <FORM method="post" action="inscription2.php">
+            <div class="input-group">
+                <label for="login">Login :</label>
+                <input type="text" id="login" name="login" placeholder="Votre login" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password :</label>
+                <input type="password" id="password" name="password" placeholder="Votre mot de passe" required>
+            </div>
+            <div class="input-group">
+                <label for="repeat-password">Répéter le Password :</label>
+                <input type="password" id="repeat-password" name="repeat-password" placeholder="Répétez votre mot de passe" required>
+            </div>
+            <div class="input-group">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+            </div>
+            <div class="input-group">
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+            </div>
+            <div class="input-group">
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" placeholder="Votre email" required>
+            </div>
+			<div class="input-group">
+                <label for="tel">Téléphone :</label>
+                <input type="tel" id="tel" name="tel" placeholder="Votre téléphone">
+            </div>
+            <div class="input-group">
+                <label for="date-naissance">Date de naissance :</label>
+                <input type="date" id="date-naissance" name="date-naissance" required>
+            </div>
+            <div class="radio-group">
+                <label>Sexe :</label>
+                <label><input type="radio" name="sexe" value="homme" required> Homme</label>
+                <label><input type="radio" name="sexe" value="femme"> Femme</label>
+            </div>
+            <div class="input-group">
+                <label for="bac-annee">Année du bac :</label>
+                <select id="bac-annee" name="bac-annee" required>
+                    <option value="" disabled selected>Sélectionnez une année</option>
+                    <script>
+                        // Ajoute les années automatiquement
+                        const currentYear = new Date().getFullYear();
+                        for (let year = currentYear; year >= 1980; year--) {
+                            document.write(`<option value="${year}">${year}</option>`);
+                        }
+                    </script>
+                </select>
+            </div>
+            <button type="submit" class="button">S'inscrire</button>
+        </form>
+    </div>
+</body>
+</html>
