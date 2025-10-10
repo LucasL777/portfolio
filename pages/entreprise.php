@@ -39,23 +39,30 @@
         </li> 
       </ul>
     </section>
-
-    
-
-    
-
-    
-        
-
-
-      
-
+    <section>
+      <h2 class="text-2xl font-semibold text-fonce mb-4">Mes comptes-rendus hebdomadaires</h2>
+      <ul class="space-y-4">
+        <li class="bg-white rounded shadow p-4">
+          <a href="reporting/Reporting_03_10.pdf" class="text-corail hover:underline" target="_blank">Reporting d'activité du 03/10/25</a>
+          <a href="reporting/Reporting_26_09.pdf" class="text-corail hover:underline" target="_blank">Reporting d'activité du 26/09/25</a>
+          <a href="reporting/Reporting_19_09.pdf" class="text-corail hover:underline" target="_blank">Reporting d'activité du 19/09/25</a>
+          <a href="reporting/Reporting_12_09.pdf" class="text-corail hover:underline" target="_blank">Reporting d'activité du 12/09/25</a>
+          <a href="reporting/Reporting_05_09.pdf" class="text-corail hover:underline" target="_blank">Reporting d'activité du 05/09/25</a>
+        </li> 
+      </ul>
+    </section>
+     <section>
+      <h2 class="text-2xl font-semibold text-fonce mb-4">Projet 1</h2>
+      <ul class="space-y-4">
+        <li class="bg-white rounded shadow p-4">
+        </li> 
+      </ul>
+    </section>
     </div>
   </main>
   </div>
   <footer class="bg-fonce text-pastel text-center py-4 mt-10">
     <p>&copy; 2025 - Lucas Laulanet | Tous droits réservés</p>
   </footer>
-
 </body>
 </html>
