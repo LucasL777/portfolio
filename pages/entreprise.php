@@ -43,6 +43,7 @@
       <h2 class="text-2xl font-semibold text-fonce mb-4">Mes comptes-rendus hebdomadaires</h2>
       <ul class="space-y-4">
         <li class="bg-white rounded shadow p-4">
+          <a href="reporting/Reporting_10_10.pdf" class="text-corail hover:underline" target="_blank">Reporting d'activité du 10/10/25</a>
           <a href="reporting/Reporting_03_10.pdf" class="text-corail hover:underline" target="_blank">Reporting d'activité du 03/10/25</a>
           <a href="reporting/Reporting_26_09.pdf" class="text-corail hover:underline" target="_blank">Reporting d'activité du 26/09/25</a>
           <a href="reporting/Reporting_19_09.pdf" class="text-corail hover:underline" target="_blank">Reporting d'activité du 19/09/25</a>
